@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520">
+  <title>Si Bulat · karakter contoh generik (MIT)</title>
+  <!-- kaki -->
+  <ellipse cx="150" cy="500" rx="48" ry="18" fill="#f59e3b"/>
+  <ellipse cx="250" cy="500" rx="48" ry="18" fill="#f59e3b"/>
+  <!-- lengan -->
+  <path d="M78 300 Q36 300 30 250" stroke="#21998b" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <circle cx="30" cy="246" r="18" fill="#2bb3a3"/>
+  <path d="M322 300 Q362 320 366 360" stroke="#21998b" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <circle cx="366" cy="364" r="18" fill="#2bb3a3"/>
+  <!-- badan -->
+  <ellipse cx="200" cy="300" rx="140" ry="190" fill="#2bb3a3"/>
+  <ellipse cx="200" cy="360" rx="88" ry="108" fill="#fff1d6"/>
+  <!-- daun -->
+  <path d="M200 112 C200 70 236 46 270 52 C262 92 232 112 200 112Z" fill="#7cc24a"/>
+  <path d="M200 112 C214 90 236 72 262 60" stroke="#4e8f2c" stroke-width="4" fill="none"/>
+  <!-- mata -->
+  <circle cx="155" cy="220" r="26" fill="#1d1f2b"/>
+  <circle cx="245" cy="220" r="26" fill="#1d1f2b"/>
+  <circle cx="163" cy="211" r="9" fill="#fff"/>
+  <circle cx="253" cy="211" r="9" fill="#fff"/>
+  <!-- pipi -->
+  <ellipse cx="122" cy="262" rx="20" ry="12" fill="#ff8fa3"/>
+  <ellipse cx="278" cy="262" rx="20" ry="12" fill="#ff8fa3"/>
+  <!-- mulut terbuka -->
+  <path d="M170 262 Q200 262 230 262 Q226 300 200 302 Q174 300 170 262Z" fill="#7a2333"/>
+  <ellipse cx="200" cy="292" rx="14" ry="7" fill="#ff6b81"/>
+</svg>

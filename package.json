@@ -1,0 +1,15 @@
+{
+  "name": "video-art-styles",
+  "version": "1.0.0",
+  "description": "Gaya visual video pembelajaran: aturan, engine, dan contoh kode siap tiru.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Toto Gutomo (totogutomo.com)",
+  "scripts": {
+    "render": "node _umum/alat/render.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.58.2"
+  }
+}

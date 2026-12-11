@@ -1,0 +1,8 @@
+node_modules/
+frames/
+out/
+*.tmp
+.DS_Store
+# hasil render tidak disimpan di repo (kecuali pratinjau kecil)
+*.mp4
+!pratinjau*.mp4
