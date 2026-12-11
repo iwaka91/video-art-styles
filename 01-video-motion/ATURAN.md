@@ -27,7 +27,7 @@ Kartun vektor datar yang cerah dengan **garis tepi navy tebal**, latar kertas kr
 
 ## Tipografi
 
-**Poppins** Bold (700) untuk judul, label, dan subtitle; Medium (500) untuk teks kecil. Disertakan di `engine/huruf/` (SIL OFL). Judul 50–80 px, label pil 36–44 px, subtitle 44–56 px.
+**Poppins** Bold (700) untuk judul, label, dan subtitle; Medium (500) untuk teks kecil. Disertakan di `_umum/huruf/` (SIL OFL, dipakai bersama gaya 3D Semu). Judul 50–80 px, label pil 36–44 px, subtitle 44–56 px.
 
 ## Tata letak 1080x1920
 

@@ -67,8 +67,8 @@ function adegan3(t) {
 }
 
 export async function setup(el, config) {
-  // Huruf Poppins dari engine/huruf (tidak bergantung pada huruf terpasang di komputer).
-  const url = f => new URL(`../../engine/huruf/${f}`, import.meta.url).href;
+  // Huruf Poppins dari _umum/huruf (tidak bergantung pada huruf terpasang di komputer).
+  const url = f => new URL(`../../../_umum/huruf/${f}`, import.meta.url).href;
   for (const [f, w] of [['Poppins-Bold.ttf', '700'], ['Poppins-Medium.ttf', '500']]) {
     const font = new FontFace('Poppins', `url(${url(f)})`, {weight: w});
     document.fonts.add(await font.load());
