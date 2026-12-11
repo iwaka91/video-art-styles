@@ -51,7 +51,16 @@ Si Bulat bebas dipakai dan diubah (MIT). Desainnya sengaja sederhana supaya muda
 - Dua lengan kecil berujung bulat, dua kaki oval jingga `#f59e3b`.
 - Satu helai daun kecil di puncak kepala sebagai ciri.
 
-Acuan gambar: [`karakter/si-bulat.svg`](karakter/si-bulat.svg). Tiap gaya memiliki versi Si Bulat sendiri di `engine/karakter.js` (atau berkas sejenis) yang memenuhi kontrak slot.
+Acuan gambar: [`karakter/si-bulat.svg`](karakter/si-bulat.svg). Tiap gaya memiliki versi Si Bulat sendiri:
+
+| Gaya | Berkas | Fungsi |
+|---|---|---|
+| 01 Video Motion 2D | `01-video-motion/engine/karakter.js` | `karakter({...})` → SVG, `hidup(t, {...})` |
+| 02 3D Semu | `02-3d-semu/engine/karakter.js` | `karakter(ctx, {...})`, `pemandu(pose, x, y, tinggi, t, opsi)` |
+| 03 3D three.js | `03-3d-threejs/engine/karakter.js` | `buatKarakter()` → `{root, perbarui({...})}` |
+| 04 Balok | `04-balok-roblox/engine/02_karakter.js` | `siBulat()` → `{g, body, head, wL, wR, jaw, perbarui({jaw, blink})}` |
+| 05 Paper Cut | `05-papercut/engine/karakter.js` | `karakter(ctx, {...})` |
+| 06 Papan Tulis Doodle | `06-papan-tulis-doodle/engine/karakter.js` | `karakter(k, {...})` → goresan kapur |
 
 ## Memasang karakter Anda sendiri
 
