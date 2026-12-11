@@ -8,9 +8,11 @@
 const base = new URL('./', location.href);
 const config = await fetch(new URL('timeline.json', base)).then(r => r.json());
 config.totalFrames ??= Math.round(config.duration * config.fps);
-const canvas = document.querySelector('canvas') ?? document.body.appendChild(document.createElement('canvas'));
-canvas.width = config.width ?? 1080;
-canvas.height = config.height ?? 1920;
+// Gaya kanvas memakai <canvas>; gaya SVG/HTML (mis. Doodle) memakai <div id="panggung"> dan diambil
+// dengan tangkapan layar oleh alat render.
+const canvas = document.querySelector('canvas') ?? document.getElementById('panggung');
+if (canvas instanceof HTMLCanvasElement) { canvas.width = config.width ?? 1080; canvas.height = config.height ?? 1920; }
+else canvas.style.cssText += `;position:relative;overflow:hidden;width:${config.width ?? 1080}px;height:${config.height ?? 1920}px`;
 const mod = await import(new URL(config.module ?? 'scenes.js', base).href);
 const video = await mod.setup(canvas, config);
 window.renderFrame = n => video.frame(n);
@@ -18,7 +20,8 @@ window.timeline = config;
 
 if (!new URLSearchParams(location.search).has('batch')) {
   document.body.style.cssText = 'margin:0;background:#1d1d22;display:grid;place-items:center;min-height:100svh;font:14px sans-serif;color:#ddd';
-  canvas.style.cssText = 'max-width:100vw;max-height:calc(100svh - 60px);display:block';
+  if (canvas instanceof HTMLCanvasElement) canvas.style.cssText = 'max-width:100vw;max-height:calc(100svh - 60px);display:block';
+  else { const k = Math.min(innerWidth / canvas.offsetWidth, (innerHeight - 60) / canvas.offsetHeight); canvas.style.zoom = k; }
   const bar = document.body.appendChild(document.createElement('div'));
   bar.style.cssText = 'position:fixed;bottom:12px;display:flex;gap:10px;align-items:center';
   bar.innerHTML = '<button>▶</button><input type="range" min="0" style="width:min(70vw,460px)"><span></span>';
