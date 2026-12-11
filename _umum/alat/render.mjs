@@ -8,6 +8,7 @@
 //   node _umum/alat/render.mjs 05-papercut/contoh/01-pengantar cek 0,45,300    (frame tertentu)
 //
 // Halaman contoh wajib: window.ready = true dan window.renderFrame(n) (boleh async).
+// Opsional: window.tangkapLayar = true agar frame diambil dari tangkapan layar (kanvas + teks HTML di atasnya).
 // Ukuran dan jumlah frame dibaca dari <folder-contoh>/timeline.json.
 // Variabel lingkungan: CHROMIUM_PATH (lokasi Chrome/Chromium), RESUME=1 (lewati frame yang sudah ada).
 import { chromium } from 'playwright-core';
@@ -68,6 +69,7 @@ try {
     const data = await page.evaluate(async n => {
       await window.renderFrame(n);
       if (window.captureFrame) return await window.captureFrame();
+      if (window.tangkapLayar) return null;           // halaman berlapis (kanvas + teks HTML): pakai tangkapan layar
       const c = document.querySelector('canvas');
       return c ? c.toDataURL('image/jpeg', .93).split(',')[1] : null;
     }, n);

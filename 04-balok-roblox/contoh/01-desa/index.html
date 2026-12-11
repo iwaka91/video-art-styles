@@ -1,0 +1,25 @@
+<!DOCTYPE html><html lang="id"><head><title>Balok · Contoh 01</title><meta charset="utf-8">
+<style>
+@font-face{font-family:'Montserrat';src:url('../../engine/huruf/Montserrat.ttf');font-weight:100 900}
+html,body{margin:0;background:#000;overflow:hidden}
+#wrap{position:relative;transform-origin:0 0}
+canvas{display:block}
+#ov{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;font-family:'Montserrat',sans-serif;transform-origin:0 0}
+.blk{position:absolute;left:0;width:1080px;text-align:center;font-weight:900;letter-spacing:2px;line-height:1;
+ -webkit-text-stroke:14px #1b1d3a;paint-order:stroke fill;text-shadow:0 12px 0 #1b1d3a,0 20px 24px rgba(0,0,0,.35)}
+.pill{position:absolute;left:50%;transform:translateX(-50%);background:#ffd23f;color:#1b1d3a;font-weight:900;font-size:52px;
+ padding:14px 44px 12px;border-radius:18px;border:8px solid #1b1d3a;box-shadow:0 10px 0 #1b1d3a;letter-spacing:10px}
+#flash{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#fff;opacity:0}
+</style></head><body>
+<div id="wrap"><canvas id="c"></canvas>
+<div id="ov">
+ <div id="t0" class="pill" style="top:330px">CONTOH</div>
+ <div id="t1" class="blk" style="top:470px;font-size:118px;color:#fff">DUNIA</div>
+ <div id="t2" class="blk" style="top:610px;font-size:112px;color:#ffd23f">BALOK</div>
+ <div id="e1" class="blk" style="top:360px;font-size:150px;color:#ff9a1f">AYO</div>
+ <div id="e2" class="blk" style="top:530px;font-size:150px;color:#fff">BELAJAR!</div>
+ <div id="flash"></div>
+</div></div>
+<script src="../../../_umum/pustaka/three.min.js"></script>
+<script src="main.js"></script>
+</body></html>

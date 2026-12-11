@@ -29,7 +29,7 @@ Baca hanya folder gaya yang dipilih. Jangan mencampur engine dua gaya dalam satu
 - Mengisi `window.ready = true` setelah siap.
 - Menyediakan `window.renderFrame(n)` yang menggambar frame ke-n.
 - Ukuran dan durasi dibaca dari `timeline.json` (`width`, `height`, `fps`, `totalFrames`).
-- Bila halaman memakai `<canvas>`, frame diambil dari kanvas itu; bila tidak, alat render mengambil tangkapan layar halaman.
+- Bila halaman memakai `<canvas>`, frame diambil dari kanvas itu; bila tidak (atau bila `window.tangkapLayar = true`, mis. kanvas 3D dengan teks HTML di atasnya), alat render mengambil tangkapan layar halaman.
 
 ## Batasan
 
