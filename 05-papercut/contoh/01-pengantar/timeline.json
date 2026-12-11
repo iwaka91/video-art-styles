@@ -1,0 +1,35 @@
+{
+ "module": "scenes.js",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 26,
+ "totalFrames": 780,
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0,
+   "end": 4.5
+  },
+  {
+   "id": "sapaan",
+   "start": 4.5,
+   "end": 9.5
+  },
+  {
+   "id": "bukti",
+   "start": 9.5,
+   "end": 15.5
+  },
+  {
+   "id": "perjalanan",
+   "start": 15.5,
+   "end": 20.5
+  },
+  {
+   "id": "refleksi",
+   "start": 20.5,
+   "end": 26
+  }
+ ]
+}
