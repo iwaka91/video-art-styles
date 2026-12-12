@@ -76,3 +76,14 @@ Setiap video jadi disimpan bersama satu dokumen arsip yang memuat:
 - Satu frame hanya bergantung pada nomor frame (deterministik). Acak selalu pakai benih (`rng(seed)`).
 - Render: halaman HTML → Playwright mengambil gambar per frame → FFmpeg merakit MP4 (H.264, `yuv420p`, AAC). Lihat `MENJALANKAN.md`.
 - Hasil render (`frames/`, `*.mp4`) tidak disimpan di repo.
+
+## 10. Sampul (cover) dan zona aman grid profil
+
+Grid profil (TikTok, dan serupa di Reels) menampilkan sampul 9:16 sebagai potongan 3:4 yang dipusatkan, dan tepi kiri-kanan ikut terpotong sedikit. Angka jumlah tayang juga menutup pojok kiri bawah. Akibatnya sampul yang tampak pas di YouTube bisa terpotong di grid. Untuk sampul 1080x1920:
+
+- **Kotak aman**: semua teks dan wajah karakter berada di dalam x 110–970 dan y 300–1620 (±10% kiri-kanan, ±15% atas-bawah).
+- **Pojok kiri bawah** (x < 400, y > 1500) bebas dari teks dan wajah karakter (tertutup angka tayang).
+- Latar dan hiasan boleh meluber sampai tepi; hanya isi penting yang masuk kotak aman.
+- Judul besar dibuat maksimal ±860 px lebarnya, bukan memenuhi lebar frame. Label seri, subjudul, dan kredit juga dipindah ke dalam kotak aman (bukan di tepi atas atau bawah).
+- **Uji**: potong sampul ke 3:4 (1080x1440 bagian tengah), lalu persempit ±5% kiri dan kanan; semua teks harus tetap utuh dan terbaca.
+- Sampul horizontal 16:9 untuk YouTube tidak dipotong grid, tetapi tetap dibuat dari tata letak yang sama agar mudah dibuat ulang.

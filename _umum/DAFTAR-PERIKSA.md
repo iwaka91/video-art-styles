@@ -9,6 +9,7 @@
 ## Visual
 - [ ] Frame awal, tengah, dan akhir tiap adegan sudah dicek sebagai gambar.
 - [ ] Tidak ada benda penting di zona aman (±250 px atas, ±450 px bawah, ±150 px kanan pada 1080x1920).
+- [ ] Sampul: teks dan wajah karakter di dalam kotak aman (x 110–970, y 300–1620), pojok kiri bawah bebas; sudah diuji dipotong 3:4 (lihat `ATURAN-UMUM.md` bagian 10).
 - [ ] Teks terbaca di layar HP (judul ≥ 60 px, label ≥ 36 px pada 1080 lebar).
 - [ ] Setiap benda masuk dengan gerak; kamera tidak diam total.
 - [ ] Warna dan huruf konsisten dengan `ATURAN.md` gaya.
